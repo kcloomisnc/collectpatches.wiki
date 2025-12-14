@@ -1,0 +1,1 @@
+CollectPatches is a web-based patch collection tracking platform for scouts, military, first responders, and collectors. Organize patches, upload photos, track wishlists, and manage your collection in one place. Includes AI-assisted patch identification and a 30-day free trial. Start your collection today! https://collectpatches.com/
